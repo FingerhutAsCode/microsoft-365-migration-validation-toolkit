@@ -1,0 +1,6 @@
+.env
+*.pfx
+*.cer
+*.key
+batch.csv
+DONOTREADME.md
